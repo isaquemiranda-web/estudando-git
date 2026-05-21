@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="" class="logo">
+                <span>💡</span>
+                Aprenda HTML
+            </a>
+            <ul class="lista-nav">
+                <li>Conceitos</li>
+                <li>Contador</li>
+                <li>Formulário</li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero"> <!--Primeira Secao do Site-->
+        <h1>Estude código na prática🚀</h1>
+        <p>Este site foi criado para estudar Web Design.</p>
+        <div class="button-hero">
+            <a class="btn btn-primario" href="">Estudar</a>
+            <a class="btn btn-secundario" href="">Formulário</a>
+        </div>
+    </section>
+
+    <section class="grid-cartoes"> <!--Segunda Secao do Site-->
+        <div class="titulo">
+            <h2>Conceitos Fundamentais</h2>
+            <p>Tres pilares da WEB</p>
+        </div>
+        <div class="card-group">
+           <div class="card">
+                <div class="card-icone azul">🏗️</div>
+                <h2>HTML-Estrutura</h2>
+                <p>Conteúdo e Hierarquia</p>
+           </div>
+           <div class="card">
+                <div class="card-icone amarelo">🖌️</div>
+                <h2>CSS-Estilo</h2>
+                <p>Define fontes, cores, dimensoes...</p>
+           </div>
+           <div class="card">
+                <div class="card-icone verde">💻</div>
+                <h2>Javascript-Comportamento</h2>
+                <p>Adiciona interatividade</p>
+           </div>
+           <div class="card">
+                <div class="card-icone roxo">📅</div>
+                <h2>CSS-Grid e Flexbox</h2>
+                <p>Uma forma de estruturar a página</p>
+           </div>
+        </div>
+    </section>
+
+    <section>
+        <div> <!--Titulo + Texto-->
+            <h2> Contador Interativo </h2>
+            <p>Exemplo Javascript DOM</p>
+        </div>
+        
+        <div> <!--Numero + Botoes-->
+            <span>0</span>
+            <div>
+                <button>-</button>
+                <button>res</button>
+                <button>+</button>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div>
+            <h2></h2>
+            <p></p>
+        </div>
+        <div>
+            <div class="campo">
+                <label for="nome">Nome Completo</label>
+                <input type="text">
+            </div>
+            <div class="campo">
+                <label for="email" type="email">Email</label>
+                <input type="email" required>
+            </div>
+            <div class="selecao">
+                <label for="">Assunto</label>
+                <select id="assunto">
+                    <option value="">Sugestao</option>
+                    <option value="">Dúvida sobre o código</option>
+                </select>
+            </div>
+            <div class="mensagem">
+                <label for="">Mensagem</label>
+                <textarea placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <button>Enviar Mensagem</button>
+        </div>  
+    </section>
+</body>
+</html>
